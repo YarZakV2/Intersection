@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Ліниве завантаження зображень</title>
+
+</head>
+<body>
+  <h1 style="text-align:center;">Ліниве завантаження зображень</h1>
+
+
+  <img data-src="https://picsum.photos/seed/1/1200/800" alt="Зображення 1">
+  <img data-src="https://picsum.photos/seed/2/1200/800" alt="Зображення 2">
+  <img data-src="https://picsum.photos/seed/3/1200/800" alt="Зображення 3">
+  <img data-src="https://picsum.photos/seed/4/1200/800" alt="Зображення 4">
+  <img data-src="https://picsum.photos/seed/5/1200/800" alt="Зображення 5">
+
+
+  <button id="loadImagesBtn">Завантажити всі зображення</button>
+
+ 
+
+    <!-- 
+      ПОЯСНЕННЯ:
+      - data-src зберігає посилання на важке зображення.
+      - IntersectionObserver "спостерігає" за кожним img.
+      - Коли зображення входить у viewport (зону видимості), 
+        його src замінюється на data-src і воно завантажується.
+      - Додається клас "loaded" для плавної появи.
+      - Додатково можна завантажити всі зображення вручну через кнопку.
+      
+      ПОКРАЩЕННЯ В МАЙБУТНЬОМУ:
+      - Використовувати WebP/JPEG XL формати для оптимізації.
+      - Додавати різні версії зображень під різні роздільності (srcset).
+      - Реалізувати skeleton-loader замість простого фону.
+     -->
+      <script src="main.js"></script>
+</body>
+</html>
